@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "google-services": {
+      "command": "python",
+      "args": [
+        "/path/to/your/project/src/mcp_server.py"
+      ],
+      "env": {}
+    },
+    "postgresql-db": {
+      "command": "python",
+      "args": [
+        "/path/to/your/project/src/postgres_mcp.py"
+      ],
+      "env": {}
+    },
+    "mongodb": {
+      "command": "python",
+      "args": [
+        "/path/to/your/project/src/mongodb_mcp.py"
+      ],
+      "env": {}
+    }
+  }
+}

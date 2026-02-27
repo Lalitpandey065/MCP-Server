@@ -1,0 +1,15 @@
+{
+  "google": {
+    "clientId": "your-google-client-id.apps.googleusercontent.com",
+    "clientSecret": "your-google-client-secret",
+    "redirectUri": "http://localhost",
+    "spreadsheetId": "your-spreadsheet-id",
+    "calendarId": "primary"
+  },
+  "database": {
+    "url": "postgresql://user:password@host:5432/dbname?sslmode=require"
+  },
+  "mongodb": {
+    "uri": "mongodb+srv://user:<password>@cluster.mongodb.net/?appName=YourApp"
+  }
+}
